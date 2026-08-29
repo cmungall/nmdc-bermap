@@ -1,0 +1,118 @@
+microcosm_id	treatment_code	treatment_label	isotope_label	phase_at_sampling	incub_days_min	incub_days_max	sub_timepoints	replicates	in_nmdc_sip	in_nmdc_bulk_mg
+GRE-MB-001	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	12	12	0	1	no	no
+GRE-MB-002	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	12	12	0	2	no	no
+GRE-MB-003	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	12	12	0	3	no	no
+GRE-MB-004	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	30	1	no	no
+GRE-MB-005	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	30	3	no	no
+GRE-MB-006	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	30	2	no	no
+GRE-MB-007	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	210	1	no	no
+GRE-MB-008	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	210	2	no	no
+GRE-MB-009	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	30	1	no	no
+GRE-MB-010	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	30	2	no	no
+GRE-MB-011	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	30	3	no	no
+GRE-MB-012	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	210	1	no	no
+GRE-MB-013	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	210	2	no	no
+GRE-MB-014	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	12	12	210	3	no	no
+GRE-MB-015	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	20	20	0	1	no	no
+GRE-MB-016	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	20	20	0	2	no	no
+GRE-MB-018	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	30	1	no	no
+GRE-MB-019	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	30	2	no	no
+GRE-MB-020	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	30	3	no	no
+GRE-MB-021	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	210	1	no	no
+GRE-MB-023	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	210	2	no	no
+GRE-MB-024	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	20	20	210	3	no	no
+GRE-MB-025	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	23	23	0	1	no	no
+GRE-MB-026	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	23	23	0	2	no	no
+GRE-MB-027	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	23	23	0	3	no	no
+GRE-MB-028	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	23	23	30	1	no	no
+GRE-MB-029	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	23	23	30	2	no	no
+GRE-MB-030	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	23	23	30	3	no	no
+GRE-MB-031	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	23	23	210	1	no	no
+GRE-MB-032	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	23	23	210	2	no	no
+GRE-MB-034	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	33	33	0	1	no	no
+GRE-MB-035	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	33	33	0	2	no	no
+GRE-MB-036	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	33	33	0	3	no	no
+GRE-MB-037	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	36	36	0	1	no	no
+GRE-MB-038	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	36	36	0	2	no	no
+GRE-MB-039	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	anox	36	36	0	3	no	no
+GRE-MB-040	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	36	36	30	1	no	no
+GRE-MB-041	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	36	36	30	2	no	no
+GRE-MB-042	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	36	36	30	3	no	no
+GRE-MB-049	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	33	33	0	1	no	no
+GRE-MB-050	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	33	33	0	2	no	no
+GRE-MB-051	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	33	33	0	3	no	no
+GRE-MB-052	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	44	44	0	1	yes	no
+GRE-MB-053	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	44	44	0	2	yes	no
+GRE-MB-054	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	44	44	0	3	no	no
+GRE-MB-055	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	44	44	0	4	no	no
+GRE-MB-056	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	13C	oxic	44	44	0	5	no	no
+GRE-MB-060	statoxic	static oxic (a.k.a. OX)	13C	oxic	36	36	0	1	no	no
+GRE-MB-061	statoxic	static oxic (a.k.a. OX)	13C	oxic	36	36	0	2	no	no
+GRE-MB-062	statoxic	static oxic (a.k.a. OX)	13C	oxic	36	36	0	3	no	no
+GRE-MB-063	statoxic	static oxic (a.k.a. OX)	13C	oxic	44	44	0	1	no	no
+GRE-MB-064	statoxic	static oxic (a.k.a. OX)	13C	oxic	44	44	0	2	no	no
+GRE-MB-065	statoxic	static oxic (a.k.a. OX)	13C	oxic	44	44	0	3	yes	no
+GRE-MB-066	statoxic	static oxic (a.k.a. OX)	13C	oxic	44	44	0	4	yes	no
+GRE-MB-067	statoxic	static oxic (a.k.a. OX)	13C	oxic	44	44	0	5	no	no
+GRE-MB-074	statoxic	static oxic (a.k.a. OX)	12C	oxic	23	23	0	1	no	no
+GRE-MB-075	statoxic	static oxic (a.k.a. OX)	12C	oxic	23	23	0	2	no	no
+GRE-MB-076	statoxic	static oxic (a.k.a. OX)	12C	oxic	23	23	0	3	no	no
+GRE-MB-077	statoxic	static oxic (a.k.a. OX)	12C	oxic	36	36	0	1	no	no
+GRE-MB-078	statoxic	static oxic (a.k.a. OX)	12C	oxic	36	36	0	2	no	no
+GRE-MB-079	statoxic	static oxic (a.k.a. OX)	12C	oxic	36	36	0	3	no	no
+GRE-MB-080	statoxic	static oxic (a.k.a. OX)	12C	oxic	44	44	0	4	no	yes
+GRE-MB-081	statoxic	static oxic (a.k.a. OX)	12C	oxic	44	44	0	1	no	no
+GRE-MB-082	statoxic	static oxic (a.k.a. OX)	12C	oxic	44	44	0	5	yes	yes
+GRE-MB-083	statoxic	static oxic (a.k.a. OX)	12C	oxic	44	44	0	2	no	no
+GRE-MB-084	statoxic	static oxic (a.k.a. OX)	12C	oxic	44	44	0	3	yes	no
+GRE-MB-085	statanox	static anoxic (a.k.a. AN)	13C	anox	44	44	0	1	no	no
+GRE-MB-086	statanox	static anoxic (a.k.a. AN)	13C	anox	44	44	0	2	no	no
+GRE-MB-087	statanox	static anoxic (a.k.a. AN)	13C	anox	44	44	0	3	no	no
+GRE-MB-088	statanox	static anoxic (a.k.a. AN)	13C	anox	44	44	0	4	yes	no
+GRE-MB-089	statanox	static anoxic (a.k.a. AN)	13C	anox	44	44	0	5	yes	no
+GRE-MB-090	statanox	static anoxic (a.k.a. AN)	13C	anox	36	36	0	1	no	no
+GRE-MB-091	statanox	static anoxic (a.k.a. AN)	13C	anox	36	36	0	2	no	no
+GRE-MB-092	statanox	static anoxic (a.k.a. AN)	13C	anox	36	36	0	3	no	no
+GRE-MB-102	statanox	static anoxic (a.k.a. AN)	12C	anox	23	23	0	1	no	no
+GRE-MB-103	statanox	static anoxic (a.k.a. AN)	12C	anox	23	23	0	2	no	no
+GRE-MB-104	statanox	static anoxic (a.k.a. AN)	12C	anox	23	23	0	3	no	no
+GRE-MB-105	statanox	static anoxic (a.k.a. AN)	12C	anox	36	36	0	1	no	no
+GRE-MB-106	statanox	static anoxic (a.k.a. AN)	12C	anox	36	36	0	2	no	no
+GRE-MB-107	statanox	static anoxic (a.k.a. AN)	12C	anox	36	36	0	3	no	no
+GRE-MB-108	statanox	static anoxic (a.k.a. AN)	12C	anox	44	44	0	4	yes	yes
+GRE-MB-109	statanox	static anoxic (a.k.a. AN)	12C	anox	44	44	0	1	yes	no
+GRE-MB-110	statanox	static anoxic (a.k.a. AN)	12C	anox	44	44	0	2	no	no
+GRE-MB-111	statanox	static anoxic (a.k.a. AN)	12C	anox	44	44	0	5	no	yes
+GRE-MB-112	statanox	static anoxic (a.k.a. AN)	12C	anox	44	44	0	3	no	no
+GRE-MB-113	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	anox	0	0	0	2	no	no
+GRE-MB-114	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	anox	0	0	0	3	no	no
+GRE-MB-115	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	anox	0	0	0	1	no	no
+GRE-MB-116	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	44	44	0	1	no	no
+GRE-MB-117	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	44	44	0	2	yes	no
+GRE-MB-139	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	anox	23	23	0	1	no	no
+GRE-MB-140	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	anox	23	23	0	2	no	no
+GRE-MB-141	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	anox	23	23	0	3	no	no
+GRE-MB-142	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	23	23	30	1	no	no
+GRE-MB-144	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	23	23	30	2	no	no
+GRE-MB-145	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	23	23	210	1	no	no
+GRE-MB-146	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	23	23	210	2	no	no
+GRE-MB-148	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	36	36	0	1	no	no
+GRE-MB-149	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	36	36	0	2	no	no
+GRE-MB-150	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	36	36	0	3	no	no
+GRE-MB-163	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	36	36	0	1	no	no
+GRE-MB-164	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	36	36	0	2	no	no
+GRE-MB-165	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	36	36	0	3	no	no
+GRE-MB-166	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	44	44	0	3	yes	no
+GRE-MB-167	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	44	44	0	4	no	no
+GRE-MB-168	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	13C	oxic	44	44	0	5	yes	no
+GRE-MB-169	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	44	44	0	1	yes	no
+GRE-MB-170	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	44	44	0	4	no	yes
+GRE-MB-171	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	44	44	0	2	yes	no
+GRE-MB-172	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	44	44	0	5	no	yes
+GRE-MB-173	flux4day	flux 4-day (4d anoxic / 4d oxic; a.k.a. HF, high-frequency)	12C	oxic	44	44	0	3	no	no
+GRE-MB-174	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	44	44	0	1	yes	no
+GRE-MB-175	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	44	44	0	2	no	no
+GRE-MB-176	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	44	44	0	4	yes	yes
+GRE-MB-177	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	44	44	0	3	no	no
+GRE-MB-178	flux8day	flux 8-day (4d anoxic / 8d oxic; a.k.a. LF, low-frequency)	12C	oxic	44	44	0	5	yes	yes
+GRE-MB-179	pretreat	pretreatment (T=0; 16 d of two 4d-oxic/4d-anoxic cycles)	00C	oxic	0	0	210	3	no	no

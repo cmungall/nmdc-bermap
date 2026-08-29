@@ -2166,7 +2166,11 @@ genomic_science_sfas:
       dose, oxic/anoxic cycling regime) lives only in the unstructured biosample `description`
       free-text column — none surfaced as structured fields. Example: "44 days of incubation with
       ryegrass amendment (10% of native soil C), fluctuating 4 days anoxic (N2 gas) and 4 days
-      oxic (21% O2) regime";
+      oxic (21% O2) regime". Resolved 2026-08-29: per-microcosm (treatment, isotope, incubation
+      duration, replicate) map for all 22 NMDC-registered microcosms recovered from the paired
+      MassIVE metabolomics deposit MSV000093271 (mzML filenames encode the design); snapshot at
+      db/agentic_ingests/sty-11-076c9980/microcosm_treatment_map.tsv. Cross-validated against
+      Riley et al. 2023 Microbiol Spectr Table S3;
       (4) Schema pattern differs from other NMDC studies — uses GOLD-style fields (community,
       habitat, location, sample_collection_site, ncbi_taxonomy_name, gold_biosample_identifiers)
       rather than experimental_factor_other / other_treatment;

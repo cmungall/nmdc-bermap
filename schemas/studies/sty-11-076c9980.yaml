@@ -62,7 +62,13 @@ slots:
         duration, C amendment identity and dose, anoxic/oxic cycling) lives only in the unstructured
         `description` free-text column, e.g. "44 days of incubation with ryegrass amendment (10% of
         native soil C), fluctuating 4 days anoxic (N2 gas) and 4 days oxic (21% O2) regime". Parse
-        from description to recover. Audit 2026-06-18.'
+        from description to recover. Audit 2026-06-18. UPDATE 2026-08-29: per-microcosm treatment
+        map now recovered from the paired MassIVE metabolomics deposit `MSV000093271` (mzML
+        filenames encode `GRE-MB-<mcm>_<treatment>-<isotope>-<phase>-<days>-<sub>_<rep>`). Covers
+        all 22 NMDC-registered microcosms; cross-validated against Riley et al. 2023 Table S3
+        (PMC10434106). Snapshot at `db/agentic_ingests/sty-11-076c9980/microcosm_treatment_map.tsv`.
+        See `schemas/studies/sty-11-076c9980.qc.md` (2026-08-29 update section) for the recovery
+        method.'
   tropical_soil_source:
     title: tropical soil source
     description: Luquillo Experimental Forest soil source represented in the enrichment experiment.
